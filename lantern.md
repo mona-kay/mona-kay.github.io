@@ -15,4 +15,18 @@ Lantern is a quiet, private writing app for the Mac, made for writing a memoir.
 
 Lantern has no accounts, no ads, no tracking and no AI features.
 
+## Download
+
+[Download Lantern for Mac](https://github.com/mona-kay/mona-kay.github.io/releases/download/lantern-v1.0.0/Lantern-1.0.0-universal.dmg)
+
+Version 1.0.0 · 231 MB · macOS 12 (Monterey) or newer · Intel and Apple silicon
+
+### Installing
+
+1. Open the downloaded file and drag **Lantern** into **Applications**.
+2. Open Lantern. The Mac will say it can't check the app for malicious software, because Lantern isn't sold through Apple. Click **Done**.
+3. Go to **System Settings › Privacy & Security**, scroll down, and click **Open Anyway** next to Lantern. Then enter your Mac password.
+
+You only need to do this the first time. After that, Lantern opens like any other app.
+
 [Privacy policy](/lantern/privacy/)
