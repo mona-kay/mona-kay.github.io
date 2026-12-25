@@ -16,10 +16,14 @@ Everything you write in Lantern is saved in a folder on your own computer. Backu
 
 ## Google Drive (optional)
 
-If you choose to connect Google Drive, Lantern signs in to **your own** Google account and keeps a copy of each chapter as a Google Doc in a folder you choose.
+If you choose to connect Google Drive, Lantern signs in to **your own** Google account and keeps a copy of each chapter as a Google Doc in a Drive folder you choose.
 
-- Lantern asks only for Google's most limited Drive permission (`drive.file`). It can see and change **only the files Lantern itself creates** — not the rest of your Drive.
-- Lantern uses that access only to create, update, read back and organize those chapter documents.
+- Lantern asks only for Google's most limited Drive permission (`drive.file`). It can see and change **only the folder you choose, the documents Lantern creates, and any Google Docs you pick to import**. It cannot see the rest of your Drive.
+- Lantern uses that access only to:
+  - create and update your chapter documents;
+  - read them back, so that changes made in Google Docs are kept in Lantern;
+  - import the Google Docs you pick, and keep a doc you imported as a chapter up to date in place;
+  - tidy up, by moving documents for chapters you removed, and originals that were split into several chapters, into subfolders. Nothing is deleted.
 - Your Google sign-in is stored securely in your Mac's Keychain. It is never sent anywhere except to Google.
 - You can disconnect at any time in Lantern's Settings, or remove Lantern's access at [myaccount.google.com/permissions](https://myaccount.google.com/permissions).
 
