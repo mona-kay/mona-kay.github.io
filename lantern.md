@@ -17,9 +17,9 @@ Lantern has no accounts, no ads, no tracking and no AI features.
 
 ## Download
 
-[Download Lantern for Mac](https://github.com/mona-kay/mona-kay.github.io/releases/download/lantern-v1.2.0/Lantern-1.2.0-universal.dmg)
+[Download Lantern for Mac](https://github.com/mona-kay/mona-kay.github.io/releases/download/lantern-v1.2.1/Lantern-1.2.1-universal.dmg)
 
-Version 1.2.0 · 242 MB · macOS 12 (Monterey) or newer · Intel and Apple silicon
+Version 1.2.1 · 233 MB · macOS 12 (Monterey) or newer · Intel and Apple silicon
 
 ### Installing
 
