@@ -6,10 +6,10 @@ permalink: /lantern/
 
 # Lantern
 
-Lantern is a quiet, private writing app for the Mac, made for writing a memoir.
+Lantern is a quiet, private writing app for the Mac, made for writing a book: a memoir, a novel, short stories or nonfiction.
 
 - Write in chapters and scenes, with simple formatting buttons — no special codes to learn
-- Everything is saved automatically on your own Mac, with daily backups
+- Everything is saved automatically on your own Mac, with daily backups, and Lantern reopens right where you left off
 - Export to Word or PDF when you're ready to share
 - Optional: keep a copy of each chapter in Google Docs, in your own Google Drive
 
@@ -17,9 +17,9 @@ Lantern has no accounts, no ads, no tracking and no AI features.
 
 ## Download
 
-[Download Lantern for Mac](https://github.com/mona-kay/mona-kay.github.io/releases/download/lantern-v1.2.1/Lantern-1.2.1-universal.dmg)
+[Download Lantern for Mac](https://github.com/mona-kay/mona-kay.github.io/releases/download/lantern-v1.3.0/Lantern-1.3.0-universal.dmg)
 
-Version 1.2.1 · 233 MB · macOS 12 (Monterey) or newer · Intel and Apple silicon
+Version 1.3.0 · 233 MB · macOS 12 (Monterey) or newer · Intel and Apple silicon
 
 ### Installing
 
