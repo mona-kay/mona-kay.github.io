@@ -2,6 +2,7 @@
 layout: default
 title: Lantern privacy policy
 permalink: /lantern/privacy/
+icon: /assets/img/lantern-icon.png
 ---
 
 # Lantern privacy policy

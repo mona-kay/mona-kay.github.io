@@ -2,9 +2,10 @@
 layout: default
 title: Lantern
 permalink: /lantern/
+icon: /assets/img/lantern-icon.png
 ---
 
-# Lantern
+# <img src="{{ '/assets/img/lantern-icon.png' | relative_url }}" alt="" width="96" height="96" style="vertical-align: middle; margin: 0 10px 0 -12px;"> Lantern
 
 Lantern is a quiet, private writing app for the Mac, made for writing a book: a memoir, a novel, short stories or nonfiction.
 
