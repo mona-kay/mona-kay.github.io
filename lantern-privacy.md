@@ -7,13 +7,19 @@ icon: /assets/img/lantern-icon.png
 
 # Lantern privacy policy
 
-*Last updated: December 25, 2026*
+*Last updated: December 30, 2026*
 
 Lantern is a writing app that runs on your Mac. Your writing belongs to you, and this page explains plainly what happens to it.
 
 ## Your writing stays on your Mac
 
-Everything you write in Lantern is saved in a folder on your own computer. Backups are saved to a folder you choose. Lantern does not send your writing, or anything else, to the person who made it or to any other server.
+Everything you write in Lantern is saved in a folder on your own computer. Backups are saved to a folder you choose. Lantern does not send your writing, or anything about you, to the person who made it or to any other server.
+
+## Checking for updates
+
+Once a day, Lantern downloads a small file from this website that holds the number of the newest version. Nothing about you or your writing is sent with it. As with any website, the server that hosts this one (GitHub) sees your computer's internet address when the file is fetched.
+
+If there's a new version and you choose to download it, it comes from GitHub, where Lantern's releases are kept. You can turn the daily check off in Lantern's Settings, under Updates.
 
 ## Google Drive (optional)
 
